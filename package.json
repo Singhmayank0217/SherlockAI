@@ -1,0 +1,10 @@
+{
+    "name": "sherlock-ai",
+    "version": "0.1.0",
+    "private": true,
+    "packageManager": "pnpm@10.33.2",
+    "scripts": {
+      "dev": "echo Workspace Ready",
+      "build": "echo Build Ready"
+    }
+  }
